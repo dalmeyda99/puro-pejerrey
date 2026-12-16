@@ -191,7 +191,8 @@ figure.hero-photo{margin:0 auto;width:min(100%,1527px);aspect-ratio:1527/617;hei
   .reels{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;padding-bottom:10px;-webkit-overflow-scrolling:touch}
   .reel{flex:0 0 72%;scroll-snap-align:center}
   .gallery{grid-template-columns:repeat(2,1fr);grid-auto-rows:200px}
-  .g6{grid-column:span 2}
+  .g1,.g4{grid-row:auto}
+  .g6,.g8{grid-column:span 2}
 }
 
 /* Portada: la foto se mueve dentro del marco (parallax) sin cambiar el encuadre */
