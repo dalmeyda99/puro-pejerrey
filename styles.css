@@ -207,3 +207,18 @@ figure.hero-photo img{inset:-12% 0 auto 0;height:124%}
 .menu-col .dots{flex:1;border-bottom:2px dotted rgba(10,42,94,.35);transform:translateY(-4px)}
 .menu-col .mp{font-family:'Anton',sans-serif;color:var(--blue);font-size:1.35em;letter-spacing:.03em}
 @media(max-width:800px){.menu{grid-template-columns:1fr}}
+
+/* Redes */
+.socials{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:34px}
+.social{display:block;border-radius:22px;background:#fff;border:1px solid #e3e7ef;padding:18px;text-decoration:none;color:var(--ink);box-shadow:0 8px 28px rgba(10,42,94,.08);transition:.3s}
+.social:hover{transform:translateY(-6px);box-shadow:0 16px 40px rgba(10,42,94,.18)}
+.s-head{display:flex;align-items:center;gap:14px;margin-bottom:14px}
+.s-head strong{display:block;font-size:1.15rem}.s-head small{color:var(--muted)}
+.s-ico{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;flex:none}
+.s-ico svg{width:24px;height:24px}
+.fb .s-ico{background:#1877f2}.ig .s-ico{background:linear-gradient(45deg,#f9a03f,#e1306c 55%,#833ab4)}.tt .s-ico{background:#000}
+.s-grid{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.s-grid img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:10px}
+.s-cta{display:block;margin-top:14px;text-align:center;background:var(--navy);color:#fff;border-radius:999px;padding:12px;font-weight:700}
+.social:hover .s-cta{background:var(--blue)}
+@media(max-width:900px){.socials{grid-template-columns:1fr}}
