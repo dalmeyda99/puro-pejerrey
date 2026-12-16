@@ -197,3 +197,13 @@ figure.hero-photo{margin:0 auto;width:min(100%,1527px);aspect-ratio:1527/617;hei
 
 /* Portada: la foto se mueve dentro del marco (parallax) sin cambiar el encuadre */
 figure.hero-photo img{inset:-12% 0 auto 0;height:124%}
+
+/* Carta */
+.menu{display:grid;grid-template-columns:1.4fr 1fr;gap:28px;margin-top:34px}
+.menu-col{background:var(--gold-soft);border-radius:22px;padding:clamp(24px,3.5vw,44px)}
+.menu-col h3{font-family:'Anton',sans-serif;font-weight:400;text-transform:uppercase;font-size:1.9rem;color:var(--navy);margin-bottom:18px;letter-spacing:.02em}
+.menu-col ul{list-style:none}
+.menu-col li{display:flex;align-items:baseline;gap:10px;padding:13px 0;font-size:clamp(1.05rem,1.6vw,1.3rem);color:var(--ink);font-weight:600}
+.menu-col .dots{flex:1;border-bottom:2px dotted rgba(10,42,94,.35);transform:translateY(-4px)}
+.menu-col .mp{font-family:'Anton',sans-serif;color:var(--blue);font-size:1.35em;letter-spacing:.03em}
+@media(max-width:800px){.menu{grid-template-columns:1fr}}
